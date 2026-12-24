@@ -1,6 +1,6 @@
 # MultiTech — инструкция с изображениями
 
-Версия 1.0.7 · Windows 10/11 x64
+Версия 1.0.8 · Windows 10/11 x64
 
 [HTML-файл для чтения офлайн](MultiTech-Instruction.html) — откройте файл и используйте кнопку **Download raw file** для сохранения. Все изображения встроены.
 
@@ -8,7 +8,7 @@
 
 Нужны Windows 10/11 x64 и интернет для проверки подписки. Отдельно устанавливать Python не требуется.
 
-[Скачать MultiTech 1.0.7 · ZIP](https://github.com/Pafak993/multitech-updates/releases/download/v1.0.7/MultiTech-1.0.7.zip) · [Открыть последний выпуск](https://github.com/Pafak993/multitech-updates/releases/latest)
+[Скачать MultiTech 1.0.8 · ZIP](https://github.com/Pafak993/multitech-updates/releases/download/v1.0.8/MultiTech-1.0.8.zip) · [Открыть последний выпуск](https://github.com/Pafak993/multitech-updates/releases/latest)
 
 **Скачать ZIP → Извлечь всё → Запустить MultiTech.exe.**
 
@@ -130,4 +130,4 @@
 
 **Последний выпуск:** [https://github.com/Pafak993/multitech-updates/releases/latest](https://github.com/Pafak993/multitech-updates/releases/latest)
 
-Иллюстрации интерфейса подготовлены для этой инструкции. На них нет действующих ключей, паролей, сеансов или личных данных. Текст соответствует MultiTech 1.0.7; расположение элементов может немного отличаться при другом масштабе Windows.
+Иллюстрации интерфейса подготовлены для этой инструкции. На них нет действующих ключей, паролей, сеансов или личных данных. Текст соответствует MultiTech 1.0.8; расположение элементов может немного отличаться при другом масштабе Windows.
