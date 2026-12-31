@@ -12,9 +12,9 @@
 
 [📖 Инструкция](#-инструкция) · [⌨️ Клавиши](#️-клавиши) · [🗂 Все версии](https://github.com/Pafak993/MultiTech/releases)
 
-<a href="https://rutube.ru/video/6aaecb2bd42ec91a0cc9d8f82c763344/"><img src="images/multitech-rutube.jpg" width="720" alt="Смотреть видеообзор MultiTech на RUTUBE"></a>
+<a href="https://www.youtube.com/watch?v=BDKRzSi7mLc&t=6s"><img src="images/multitech-rutube.jpg" width="720" alt="Смотреть видеообзор MultiTech на YouTube"></a>
 
-**[▶ Смотреть обзор на RUTUBE](https://rutube.ru/video/6aaecb2bd42ec91a0cc9d8f82c763344/)** · 2:03
+**[▶ Смотреть обзор на YouTube](https://www.youtube.com/watch?v=BDKRzSi7mLc&t=6s)**
 
 Панель управления · Шахта · РЖД · Грузоперевозки
 
