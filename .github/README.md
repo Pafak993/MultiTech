@@ -12,7 +12,7 @@
 
 [📖 Инструкция](#-инструкция) · [⌨️ Клавиши](#️-клавиши) · [🗂 Все версии](https://github.com/Pafak993/MultiTech/releases)
 
-<a href="https://www.youtube.com/watch?v=BDKRzSi7mLc&t=6s"><img src="images/multitech-rutube.jpg" width="720" alt="Смотреть видеообзор MultiTech на YouTube"></a>
+<a href="https://www.youtube.com/watch?v=BDKRzSi7mLc&t=6s"><img src="images/multitech-youtube.jpg" width="720" alt="Смотреть видеообзор MultiTech на YouTube"></a>
 
 **[▶ Смотреть обзор на YouTube](https://www.youtube.com/watch?v=BDKRzSi7mLc&t=6s)**
 
